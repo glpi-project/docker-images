@@ -158,6 +158,9 @@ RUN apt-get update \
   # Install mysqli PHP extension.
   && docker-php-ext-install mysqli \
   \
+  # Install pdo_mysql PHP extension.
+  && docker-php-ext-install pdo_mysql \
+  \
   # Install bcmath PHP extension.
   && docker-php-ext-install bcmath \
   \
